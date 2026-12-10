@@ -14,16 +14,17 @@ namespace WinFormsApp1
             ClientSize = new Size(400, 250);
         }
 
+        //Password Generator Title
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
         }
-
+        //"Length" Label
         private void label1_Click(object sender, EventArgs e)
         {
 
         }
-
+        //Length Slider
         private void numericUpDown1_ValueChanged(object sender, EventArgs e)
         {
             if (numericUpDown1.Value == -1)
@@ -36,7 +37,7 @@ namespace WinFormsApp1
             }
             len = (int)numericUpDown1.Value;
         }
-
+        //Include Numbers Checkbox
         private void checkBox1_CheckedChanged(object sender, EventArgs e)
         {
             if (checkBox1.Checked)
@@ -49,7 +50,7 @@ namespace WinFormsApp1
 
             }
         }
-
+        //Include Uppercase Letters Checkbox
         private void checkBox2_CheckedChanged(object sender, EventArgs e)
         {
             if (checkBox2.Checked)
@@ -62,7 +63,7 @@ namespace WinFormsApp1
 
             }
         }
-
+        //Generate Password Button
         private void button1_Click(object sender, EventArgs e)
         {
             int i = len;
@@ -75,7 +76,7 @@ namespace WinFormsApp1
             textBox1.Text = result.ToString();
 
         }
-
+      
         private void label2_Click(object sender, EventArgs e)
         {
 
@@ -84,11 +85,19 @@ namespace WinFormsApp1
         private void Form1_Load(object sender, EventArgs e)
         {
 
-        }
+        }  
 
-        private void button2_Click(object sender, EventArgs e)
+        //Copy Password Button
+        private async void button2_Click(object sender, EventArgs e)
         {
+            if (textBox1.Text == string.Empty)
+            {
+                textBox1.Text = "No password to copy.";
+            }
             Clipboard.SetText(textBox1.Text);
+            button2.Text = "Copied!";
+            await Task.Delay(1000);
+            button2.Text = "Copy";
         }
     }
 }
