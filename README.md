@@ -1,5 +1,6 @@
 # Simple Password Generator
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c155f185-b724-4088-92bb-9ad3635f47a0" />
+<img width="402" height="282" alt="image" src="https://github.com/user-attachments/assets/78b5f17f-6bf3-4ce5-9816-158a42f6be7f" />
+
 
 ## Description
 Made in C# using WinForms to structure.
