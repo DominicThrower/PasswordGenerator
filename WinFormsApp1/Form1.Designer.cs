@@ -34,6 +34,8 @@
             numericUpDown1 = new NumericUpDown();
             checkBox1 = new CheckBox();
             checkBox2 = new CheckBox();
+            label2 = new Label();
+            button2 = new Button();
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
             SuspendLayout();
             // 
@@ -58,7 +60,8 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(42, 62);
+            label1.FlatStyle = FlatStyle.Popup;
+            label1.Location = new Point(42, 64);
             label1.Name = "label1";
             label1.Size = new Size(112, 15);
             label1.TabIndex = 5;
@@ -95,11 +98,33 @@
             checkBox2.UseVisualStyleBackColor = true;
             checkBox2.CheckedChanged += checkBox2_CheckedChanged;
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(91, 100);
+            label2.Name = "label2";
+            label2.Size = new Size(44, 15);
+            label2.TabIndex = 9;
+            label2.Text = "Length";
+            label2.Click += label2_Click;
+            // 
+            // button2
+            // 
+            button2.Location = new Point(123, 177);
+            button2.Name = "button2";
+            button2.Size = new Size(75, 23);
+            button2.TabIndex = 10;
+            button2.Text = "Copy";
+            button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(346, 249);
+            Controls.Add(button2);
+            Controls.Add(label2);
             Controls.Add(checkBox2);
             Controls.Add(checkBox1);
             Controls.Add(numericUpDown1);
@@ -108,6 +133,7 @@
             Controls.Add(textBox1);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -121,5 +147,7 @@
         private NumericUpDown numericUpDown1;
         private CheckBox checkBox1;
         private CheckBox checkBox2;
+        private Label label2;
+        private Button button2;
     }
 }
