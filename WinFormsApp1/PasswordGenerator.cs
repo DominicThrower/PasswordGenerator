@@ -4,6 +4,7 @@ namespace WinFormsApp1
 {
     public partial class PasswordGenerator : Form
     {
+        
         public int len;
         public string ValidChar = "abcdefghijklmnopqrstuvwxyz";
         public PasswordGenerator()
@@ -40,29 +41,30 @@ namespace WinFormsApp1
         //Include Numbers Checkbox
         private void checkBox1_CheckedChanged(object sender, EventArgs e)
         {
-            if (checkBox1.Checked)
-            {
-                ValidChar = "abcdefghijklmnopqrstuvwxyz1234567890";
-            }
-            if (checkBox1.Checked && checkBox2.Checked)
-            {
-                ValidChar = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMONPQRSTUVWXYZ1234567890";
-
-            }
+            UpdateValidCharacters();
         }
+
         //Include Uppercase Letters Checkbox
         private void checkBox2_CheckedChanged(object sender, EventArgs e)
         {
+            UpdateValidCharacters();
+        }
+
+        private void UpdateValidCharacters()
+        {
+            StringBuilder validCharacters = new StringBuilder("abcdefghijklmnopqrstuvwxyz");
             if (checkBox2.Checked)
             {
-                ValidChar = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMONPQRSTUVWXYZ";
+                validCharacters.Append("ABCDEFGHIJKLMNOPQRSTUVWXYZ");
             }
-            if (checkBox2.Checked && checkBox1.Checked)
+            if (checkBox1.Checked)
             {
-                ValidChar = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMONPQRSTUVWXYZ1234567890";
-
+                validCharacters.Append("0123456789");
             }
+
+            ValidChar = validCharacters.ToString();
         }
+
         //Generate Password Button
         private void button1_Click(object sender, EventArgs e)
         {

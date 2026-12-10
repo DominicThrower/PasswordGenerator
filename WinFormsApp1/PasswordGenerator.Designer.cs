@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PasswordGenerator));
             textBox1 = new TextBox();
             button1 = new Button();
             label1 = new Label();
@@ -41,6 +42,8 @@
             // 
             // textBox1
             // 
+            textBox1.Enabled = false;
+            textBox1.HideSelection = false;
             textBox1.Location = new Point(42, 206);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(257, 23);
@@ -118,7 +121,7 @@
             button2.UseVisualStyleBackColor = true;
             button2.Click += button2_Click;
             // 
-            // Form1
+            // PasswordGenerator
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -131,8 +134,9 @@
             Controls.Add(label1);
             Controls.Add(button1);
             Controls.Add(textBox1);
-            Name = "Form1";
-            Text = "Form1";
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Name = "PasswordGenerator";
+            Text = "Password Generator";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
             ResumeLayout(false);
