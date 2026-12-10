@@ -36,25 +36,36 @@ namespace WinFormsApp1
 
         private void checkBox1_CheckedChanged(object sender, EventArgs e)
         {
-             if (checkBox2.Checked)
+            if (checkBox1.Checked)
             {
-                ValidChar += "1234567890";
+                ValidChar = "abcdefghijklmnopqrstuvwxyz1234567890";
+            }
+            if (checkBox1.Checked && checkBox2.Checked)
+            {
+                ValidChar = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMONPQRSTUVWXYZ1234567890";
+
             }
         }
 
         private void checkBox2_CheckedChanged(object sender, EventArgs e)
         {
-           if (checkBox1.Checked)
+           if (checkBox2.Checked)
             {
-                ValidChar += "ABCDEFGHIJKLMONPQRSTUVWXYZ";
+                ValidChar = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMONPQRSTUVWXYZ";
             }
+            if (checkBox2.Checked && checkBox1.Checked)
+            {
+                ValidChar = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMONPQRSTUVWXYZ1234567890";
+            
+        }
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
+            int i = len;
             StringBuilder result = new StringBuilder();
             Random rand = new Random();
-            while(0 < len--)
+            while(0 < i--)
             {
                 result.Append(ValidChar[rand.Next(ValidChar.Length)]);
             }

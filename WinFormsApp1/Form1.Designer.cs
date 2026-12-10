@@ -76,7 +76,7 @@
             // checkBox1
             // 
             checkBox1.AutoSize = true;
-            checkBox1.Location = new Point(42, 152);
+            checkBox1.Location = new Point(42, 127);
             checkBox1.Name = "checkBox1";
             checkBox1.Size = new Size(122, 19);
             checkBox1.TabIndex = 7;
@@ -87,7 +87,7 @@
             // checkBox2
             // 
             checkBox2.AutoSize = true;
-            checkBox2.Location = new Point(42, 127);
+            checkBox2.Location = new Point(42, 152);
             checkBox2.Name = "checkBox2";
             checkBox2.Size = new Size(115, 19);
             checkBox2.TabIndex = 8;
