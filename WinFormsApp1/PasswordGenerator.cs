@@ -2,13 +2,16 @@ using System.Text;
 
 namespace WinFormsApp1
 {
-    public partial class Form1 : Form
+    public partial class PasswordGenerator : Form
     {
         public int len;
         public string ValidChar = "abcdefghijklmnopqrstuvwxyz";
-        public Form1()
+        public PasswordGenerator()
         {
             InitializeComponent();
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            ClientSize = new Size(400, 250);
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)

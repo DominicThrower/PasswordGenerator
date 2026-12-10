@@ -1,6 +1,6 @@
 ﻿namespace WinFormsApp1
 {
-    partial class Form1
+    partial class PasswordGenerator
     {
         /// <summary>
         ///  Required designer variable.
@@ -59,11 +59,11 @@
             // 
             // label1
             // 
-            label1.AutoSize = true;
             label1.FlatStyle = FlatStyle.Popup;
-            label1.Location = new Point(42, 64);
+            label1.Font = new Font("Segoe UI", 20F);
+            label1.Location = new Point(42, 34);
             label1.Name = "label1";
-            label1.Size = new Size(112, 15);
+            label1.Size = new Size(276, 49);
             label1.TabIndex = 5;
             label1.Text = "Password Generator";
             label1.Click += label1_Click;
